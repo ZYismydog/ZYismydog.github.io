@@ -5,3 +5,4 @@ Clean public landing hub for offline solo-operator toolkits and local LLM optimi
 - Storefront: https://luthien2.gumroad.com
 - Kit #1 ($14): https://luthien2.gumroad.com/l/lbsksj
 - Kit #2 ($9): https://luthien2.gumroad.com/l/etmoj
+- Kit #3 ($15): https://luthien2.gumroad.com/l/fteppm
